@@ -1,6 +1,6 @@
 
-### Welcome to my Pixel World👋  
-![Description](![Description](https://jphiweb.be/assets/styles/images/logo_jphiweb_dark_27-VfuITRS.svg))
+  
+![ Welcome to my Pixel World👋](![Description](https://jphiweb.be/assets/styles/images/logo_jphiweb_dark_27-VfuITRS.svg))
 <!--
 **jphNovitz/jphNovitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
